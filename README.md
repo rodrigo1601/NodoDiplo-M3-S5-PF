@@ -116,7 +116,7 @@ Es el archivo que recibe las peticiones del navegador y decide qué hacer:
 - `eliminarPaisController`: borra un país
 
 ### Servicios (paisesService.mjs)
-Funciones intermedias que llaman al repositorio. Básicamente organizan mejor el código.
+Funciones que están "en el medio". Se usan para que los controladores no tengan que hablar directamente con la base de datos. Hacen el código más ordenado.
 
 ### Repositorio (PaisesRepository.mjs)
 Acá están todas las consultas a MongoDB:
